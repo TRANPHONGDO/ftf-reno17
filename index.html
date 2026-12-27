@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Tiến độ FTF Reno17</title>
+<meta name="claude:search" content="Bảng theo dõi tiến độ FTF Reno17 của 72 shop Quảng Nam, so số HR check-in và khảo sát trên otraining với lịch từng ngày. Xem theo ngày, người chia sẻ, trạng thái shop. Giao diện trắng và xanh lá, có biểu đồ cột cộng dồn. KPI dashboard, progress tracker.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0c1510);--ink:light-dark(#14201a,#e9f2ec);--mut:light-dark(#55635b,#a3b3a9);--g:light-dark(#016C38,#4cc286);--soft:light-dark(#E8F3EC,#17281f);--line:light-dark(#d5e0d9,#2b3d33);--am:light-dark(#8f6200,#e9b23c);--red:light-dark(#B83227,#ff8a7e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "1.1 OPPO Sans VN Normal","Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+b,h1,h2,th,.b{font-family:"1.1 OPPO Sans VN Normal Bold","Be Vietnam Pro",system-ui,sans-serif;font-weight:700}
+.w{max-width:1240px;margin:auto;padding-inline:max(16px,3vw)}
+header{background:#016C38;color:#fff;padding-block:22px 28px}
+.top{display:flex;justify-content:space-between;gap:16px;align-items:center;font-size:14px}
+.top img{width:92px;filter:brightness(0) invert(1)}
+h1{font-size:clamp(28px,4.6vw,46px);line-height:1.12;margin:18px 0 8px;max-width:24ch;text-wrap:balance}
+header p{margin:0;max-width:70ch}
+h2{font-size:24px;line-height:1.2;margin:0 0 4px}
+section{padding-block:32px;border-bottom:1px solid var(--line)}
+.sub{color:var(--mut);margin:0 0 18px;font-size:15px}
+.seg{display:flex;flex-wrap:wrap;gap:8px}
+button,select,input{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;min-height:44px;padding:8px 14px}
+button{cursor:pointer}button[aria-pressed=true]{background:#016C38;color:#fff;border-color:#016C38}
+:focus-visible{outline:3px solid var(--am);outline-offset:2px}
+#kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:24px;margin-top:22px}
+#kpi b{display:block;font-size:34px;line-height:1.15}#kpi small{font-size:14px;color:var(--mut)}
+.bar{height:12px;background:var(--soft);border-radius:6px;position:relative;margin:8px 0}
+.bar i{display:block;height:100%;background:var(--g);border-radius:6px}
+.bar u{position:absolute;top:-4px;bottom:-4px;width:2px;background:var(--ink)}
+#ch{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(6px,2vw,24px);height:270px;position:relative;margin-top:26px}
+.col{display:flex;align-items:flex-end;position:relative;background:none;border:0;border-bottom:2px solid var(--ink);border-radius:0;padding:0;height:100%}
+.col .p{width:100%;background:var(--soft);border-top:3px solid var(--g);position:relative}
+.col .p span{position:absolute;z-index:1;top:-28px;left:50%;transform:translateX(-50%);padding-inline:4px;background:var(--bg);white-space:nowrap;font-size:15px}
+.col .a{position:absolute;left:18%;right:18%;bottom:0;background:var(--g)}
+.goal{position:absolute;left:0;right:0;border-top:2px dashed var(--am);pointer-events:none}
+.ax{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(6px,2vw,24px);font-size:14px;text-align:center;padding-top:8px}
+.ax small{display:block;color:var(--mut);font-size:13px}
+.key{font-size:14px;color:var(--mut);margin:16px 0 0}
+.pp{display:grid;grid-template-columns:70px 1fr 190px;gap:14px;align-items:center;padding:10px 0;border-top:1px solid var(--line)}
+.pp div:last-child{text-align:right;font-size:14px}
+.f{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}#q{flex:1 1 200px}
+table{width:100%;border-collapse:collapse;font-size:15px}th{text-align:left;font-size:14px;color:var(--mut)}
+th,td{padding:10px 10px 10px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.nu{white-space:nowrap;font-variant-numeric:tabular-nums}
+.s-du{color:var(--g)}.s-tre{color:var(--red)}.s-thieu,.s-nay{color:var(--am)}.s-cho{color:var(--mut)}
+#warn{color:var(--red);margin:12px 0 0}#warn:empty{display:none}
+footer{padding-block:24px;color:var(--mut);font-size:14px}footer p{max-width:80ch;margin:0 0 8px}
+@media(max-width:640px){.pp{grid-template-columns:52px 1fr}.pp div:last-child{grid-column:2;text-align:left}
+thead{display:none}tr{display:grid;grid-template-columns:1fr auto;padding:10px 0;border-bottom:1px solid var(--line)}td{border:0;padding:2px 0}td:nth-child(2){grid-column:1/-1;grid-row:1}td:nth-child(n+3){font-size:14px}td[data-l]::before{content:attr(data-l) " ";color:var(--mut)}}
+</style></head><body>
+<header><div class="w"><div class="top"><span>FTF Reno17, 72 shop Quảng Nam</span><img src="logo.png" alt="OPPO"></div>
+<h1 id="ti">Đang tải số liệu…</h1><p id="su"></p></div></header>
+<main class="w">
+<section><div class="seg" id="who" role="group" aria-label="Người chia sẻ"></div><p id="warn" role="status"></p><div id="kpi"></div></section>
+<section><h2>Cộng dồn theo ngày so với lịch</h2><p class="sub">Bấm vào một ngày để xem shop của ngày đó.</p><div id="ch"></div><div class="ax" id="ax"></div>
+<p class="key">Cột nhạt: HR phải đạt theo lịch. Cột đậm: HR đã check-in trên otraining. Vạch đứt: mốc 60% phải đạt trước hết ngày 30/12.</p></section>
+<section><h2>Từng người chia sẻ</h2><p class="sub">HR đã check-in trên tổng mục tiêu, vạch đứng là mốc 60%.</p><div id="pe"></div></section>
+<section><h2 id="lt">Danh sách shop</h2><p class="sub" id="ls"></p><div class="seg" id="day" role="group" aria-label="Ngày"></div>
+<div class="f"><input id="q" type="search" placeholder="Tìm tên hoặc mã shop" aria-label="Tìm shop"><select id="st" aria-label="Trạng thái"><option value="">Tất cả trạng thái</option><option value="tre">Quá lịch, chưa có HR</option><option value="thieu">Còn thiếu HR</option><option value="du">Đủ HR</option></select></div>
+<table><thead><tr><th>Lịch</th><th>Shop</th><th>Chia sẻ</th><th>Check-in</th><th>Khảo sát</th><th>Tình trạng</th></tr></thead><tbody id="tb"></tbody></table></section>
+<section><h2>Tư vấn mẫu Reno17 và test Watch5</h2><p class="sub" id="ot"></p></section></main>
+<footer class="w"><p>Nguồn: otraining.io.vn, chiến dịch T12. Reno 17series, mục F2F. Check-in là cột "Số đã train". Lịch là bản 72 shop đã chốt, có thể khác ngày đang ghi trên otraining.</p></footer>
+<script>{
+const $=i=>document.getElementById(i),E=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),DAYS=['2026-12-28','2026-12-29','2026-12-30','2026-12-31','2027-01-04','2027-01-05'],DL='2026-12-30';
+const dm=d=>d.slice(8)+'/'+d.slice(5,7),iso=t=>new Date(t-new Date(t).getTimezoneOffset()*6e4).toISOString().slice(0,10),today=()=>iso(Date.now());
+let P=[],D=null,who='',day=null;try{who=localStorage.ftfWho||''}catch(e){}
+const sum=(a,f)=>a.reduce((x,y)=>x+f(y),0),pct=(a,b)=>b?Math.round(a/b*100):0,ci=(r,s=D.shops)=>+(s[r.c]?.[0])||0,ks=r=>+(D.shops[r.c]?.[1])||0;
+const stat=r=>{const n=ci(r),t=today();return n>=r.h?['du','Đủ HR']:n?['thieu','Thiếu '+(r.h-n)+' HR']:r.d<t?['tre','Quá lịch']:r.d===t?['nay','Hôm nay']:['cho','Chưa tới lịch']};
+const at=d=>{const k=Object.keys(D.hist).filter(x=>x<=d).sort().pop();return k?D.hist[k]:{}};
+const seg=(id,items,cur,cb)=>{$(id).innerHTML=items.map(([v,l])=>`<button type="button" data-v="${E(v)}" aria-pressed="${v===cur}">${E(l)}</button>`).join('');$(id).onclick=e=>{const b=e.target.closest('button');if(b)cb(b.dataset.v)}};
+function draw(){
+ const t=today(),R=P.filter(r=>!who||r.w===who),H=sum(R,r=>r.h),C=sum(R,r=>ci(r)),K=sum(R,ks),need=Math.ceil(H*.6),nm=who||'Cả nhóm';
+ const due=sum(R.filter(r=>r.d<=t),r=>r.h),done=R.filter(r=>ci(r)>=r.h).length,left=Math.max(0,need-C);
+ $('ti').textContent=left?`${nm} còn ${left} HR để đạt 60%${t<=DL?' trước hết 30/12':', đã qua mốc 30/12'}`:`${nm} đã đạt mốc 60%`;
+ const a=new Date(D.at);$('su').textContent=`Số liệu otraining lúc ${a.toLocaleTimeString('vi-VN',{hour:'2-digit',minute:'2-digit'})} ngày ${dm(iso(+a))}. `+(t<DAYS[0]?'Lịch bắt đầu 28/12.':`Theo lịch đến hết hôm nay cần ${due} HR, đã có ${C}.`);
+ $('warn').textContent=Date.now()-a>3*36e5?'Số liệu đã cũ hơn 3 giờ, lần cập nhật gần nhất có thể chưa chạy.':'';
+ seg('who',[['','Cả nhóm'],['Độ','Độ'],['Lộc','Lộc'],['Phúc','Phúc']],who,v=>{who=v;try{localStorage.ftfWho=v}catch(e){}draw()});
+ $('kpi').innerHTML=[['HR check-in',C,H,1],['HR làm khảo sát',K,H,1],['Shop đủ HR',done,R.length,0]].map(([l,x,y,m])=>`<div>${l}<b>${x} / ${y}</b><div class="bar"><i style="width:${Math.min(100,pct(x,y))}%"></i>${m?'<u style="left:60%"></u>':''}</div><small>${pct(x,y)}%${m?`, mốc 60% là ${need} HR`:''}</small></div>`).join('');
+ const top=H*1.13;$('ch').innerHTML=DAYS.map(d=>{const p=sum(R.filter(r=>r.d<=d),r=>r.h),s=at(d),x=d<=t?sum(R,r=>ci(r,s)):0;return`<button type="button" class="col" data-v="${d}" aria-label="${dm(d)}: lịch ${p} HR, đã có ${d<=t?x:'chưa tới ngày'}"><div class="p" style="height:${p/top*100}%"><span>${d<=t?`<b>${x}</b> / `:''}${p}</span></div><div class="a" style="height:${Math.min(100,x/top*100)}%"></div></button>`}).join('')+`<div class="goal" style="bottom:${need/top*100}%"></div>`;
+ $('ch').onclick=e=>{const b=e.target.closest('button');if(b){day=b.dataset.v;list();$('lt').scrollIntoView()}};
+ $('ax').innerHTML=DAYS.map(d=>{const z=R.filter(r=>r.d===d);return`<div><b>${dm(d)}</b><small>${z.length} shop, ${sum(z,r=>r.h)} HR</small></div>`}).join('');
+ $('pe').innerHTML=['Độ','Lộc','Phúc'].map(w=>{const z=P.filter(r=>r.w===w),h=sum(z,r=>r.h),c=sum(z,r=>ci(r));return`<div class="pp"><b>${w}</b><div class="bar"><i style="width:${Math.min(100,pct(c,h))}%"></i><u style="left:60%"></u></div><div>${c} / ${h} HR, ${z.filter(r=>ci(r)>=r.h).length} / ${z.length} shop</div></div>`}).join('');
+ const tv=sum(R.filter(r=>r.m),r=>r.h),w5=sum(R.filter(r=>r.x),r=>r.h);
+ $('ot').textContent=`Mục tiêu ${nm.toLowerCase()==='cả nhóm'?'cả nhóm':nm}: ${tv} HR pass tư vấn mẫu Reno17 (shop MWG) và ${w5} HR pass test Watch5 (shop có demo). Otraining chưa tách hai mục này theo shop nên trang chưa tính % được. Số cả khu vực DA NANG, gồm cả Đà Nẵng: tư vấn AI ${+D.area?.tv||0}, bài test ${+D.area?.bt||0}.`;
+ list()}
+function list(){
+ const q=$('q').value.trim().toLowerCase(),s=$('st').value,R=P.filter(r=>(!who||r.w===who)&&(day==='all'||r.d===day)&&(!q||(r.n+' '+r.c).toLowerCase().includes(q))&&(!s||stat(r)[0]===s));
+ seg('day',[['all','Tất cả'],...DAYS.map(d=>[d,dm(d)])],day,v=>{day=v;list()});
+ $('lt').textContent=day==='all'?'Danh sách shop':'Shop ngày '+dm(day);
+ $('ls').textContent=`${R.length} shop, mục tiêu ${sum(R,r=>r.h)} HR, đã check-in ${sum(R,r=>ci(r))}, khảo sát ${sum(R,ks)}.`;
+ $('tb').innerHTML=R.map(r=>{const[k,l]=stat(r);return`<tr><td class="nu">${day==='all'?dm(r.d)+' ':''}${E(r.t)}</td><td><span class="b">${E(r.n)}</span>${r.x?' (demo Watch5)':''}</td><td>${E(r.w)}${r.s!==r.w?`, Sale ${E(r.s)}`:''}</td><td class="nu" data-l="Check-in">${ci(r)} / ${r.h}</td><td class="nu" data-l="Khảo sát">${ks(r)} / ${r.h}</td><td class="s-${k} b">${l}</td></tr>`}).join('')||'<tr><td colspan="6">Không có shop nào khớp bộ lọc.</td></tr>'}
+$('q').oninput=$('st').onchange=()=>D&&list();
+async function load(){try{const g=async u=>{const r=await fetch(u,{cache:'no-store'});if(!r.ok)throw 0;return r.json()};if(!P.length)P=(await g('plan.json')).sort((a,b)=>(a.d+a.t).localeCompare(b.d+b.t));D=await g('data.json');day??=DAYS.find(d=>d>=today())||'all';draw()}catch(e){if(!D)$('ti').textContent='Chưa tải được số liệu, anh tải lại trang giúp em';else $('warn').textContent='Chưa lấy được số liệu mới, đang hiện số của lần trước.'}}
+load();setInterval(load,3e5)
+}</script></body></html>

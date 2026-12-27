@@ -70,12 +70,12 @@ const stat=r=>{const n=ci(r),t=today();return n>=r.h?['du','Đủ HR']:n?['thieu
 const at=d=>{const k=Object.keys(D.hist).filter(x=>x<=d).sort().pop();return k?D.hist[k]:{}};
 const seg=(id,items,cur,cb)=>{$(id).innerHTML=items.map(([v,l])=>`<button type="button" data-v="${E(v)}" aria-pressed="${v===cur}">${E(l)}</button>`).join('');$(id).onclick=e=>{const b=e.target.closest('button');if(b)cb(b.dataset.v)}};
 function draw(){
- const t=today(),R=P.filter(r=>!who||gr(r)===who),H=sum(R,r=>r.h),C=sum(R,r=>ci(r)),K=sum(R,ks),need=Math.ceil(H*.6),nm=who==='Nhựt'?'Shop của Nhựt':who||'Cả nhóm';
+ const t=today(),R=P.filter(r=>!who||gr(r)===who),H=sum(R,r=>r.h),C=sum(R,r=>ci(r)),K=sum(R,ks),need=Math.ceil(H*.6),nm=who||'Cả nhóm';
  const due=sum(R.filter(r=>r.d<=t),r=>r.h),done=R.filter(r=>ci(r)>=r.h).length,left=Math.max(0,need-C);
  $('ti').textContent=left?`${nm} còn ${left} HR để đạt 60%${t<=DL?' trước hết 30/12':', đã qua mốc 30/12'}`:`${nm} đã đạt mốc 60%`;
  const a=new Date(D.at);$('su').textContent=`Số liệu otraining lúc ${a.toLocaleTimeString('vi-VN',{hour:'2-digit',minute:'2-digit'})} ngày ${dm(iso(+a))}. `+(t<DAYS[0]?'Lịch bắt đầu 28/12.':`Theo lịch đến hết hôm nay cần ${due} HR, đã có ${C}.`);
- $('warn').textContent=Date.now()-a>3*36e5?'Số liệu đã cũ hơn 3 giờ, lần cập nhật gần nhất có thể chưa chạy.':'';
- seg('who',[['','Cả nhóm'],...G.map(x=>[x,x==='Nhựt'?'Shop của Nhựt':x])],who,v=>{who=v;try{localStorage.ftfWho=v}catch(e){}draw()});
+ $('warn').textContent=Date.now()-a>4*36e5&&new Date().getHours()>=7&&new Date().getHours()<22?'Số liệu đã cũ hơn 4 giờ, lần cập nhật gần nhất có thể chưa chạy.':'';
+ seg('who',[['','Cả nhóm'],...G.map(x=>[x,x])],who,v=>{who=v;try{localStorage.ftfWho=v}catch(e){}draw()});
  $('kpi').innerHTML=[['HR check-in',C,H,1],['HR làm khảo sát',K,H,1],['Shop đủ HR',done,R.length,0]].map(([l,x,y,m])=>`<div>${l}<b>${x} / ${y}</b><div class="bar"><i style="width:${Math.min(100,pct(x,y))}%"></i>${m?'<u style="left:60%"></u>':''}</div><small>${pct(x,y)}%${m?`, mốc 60% là ${need} HR`:''}</small></div>`).join('');
  const dz=P.filter(r=>r.w==='Độ');$('dn').textContent=`Shop của Nhựt do Độ chia sẻ, tách thành nhóm riêng. Gộp cả hai nhóm, Độ chia sẻ ${dz.length} shop, đã có ${sum(dz,r=>ci(r))} / ${sum(dz,r=>r.h)} HR.`;
  const top=H*1.13;$('ch').innerHTML=DAYS.map(d=>{const p=sum(R.filter(r=>r.d<=d),r=>r.h),s=at(d),x=d<=t?sum(R,r=>ci(r,s)):0;return`<button type="button" class="col" data-v="${d}" aria-label="${dm(d)}: lịch ${p} HR, đã có ${d<=t?x:'chưa tới ngày'}"><div class="p" style="height:${p/top*100}%"><span>${d<=t?`<b>${x}</b> / `:''}${p}</span></div><div class="a" style="height:${Math.min(100,x/top*100)}%"></div></button>`}).join('')+`<div class="goal" style="bottom:${need/top*100}%"></div>`;
